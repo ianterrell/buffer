@@ -7,10 +7,10 @@ It follows the neighboring `omniapp` CLI's core choices where they fit: Rust 202
 ## Build and install on your PATH
 
 ```sh
-cd /Users/ian/Dropbox/src/buffer
+cd /Users/ian/src/personal/tools/buffer
 cargo build --release
 
-export PATH="/Users/ian/Dropbox/src/buffer/target/release:$PATH"
+export PATH="/Users/ian/src/personal/tools/buffer/target/release:$PATH"
 ```
 
 To make that permanent, add the `export PATH=...` line to `~/.zshrc`.
@@ -19,14 +19,14 @@ The CLI only reads the credential from `BUFFER_API_KEY`. Your existing file alre
 
 ```sh
 set -a
-source /Users/ian/Dropbox/write/snacks/.env
+source /Users/ian/src/personal/writing/snacks/.env
 set +a
 ```
 
 or point the CLI at the file without copying the secret:
 
 ```sh
-buffer --env-file /Users/ian/Dropbox/write/snacks/.env account
+buffer --env-file /Users/ian/src/personal/writing/snacks/.env account
 ```
 
 An already-exported environment variable takes precedence over the env file.
